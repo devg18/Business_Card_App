@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Business Card App</string>
+    <string name="developer_name">Dev Goswami</string>
+    <string name="description">Android Developer </string>
+    <string name="phone">+91 9874563210</string>
+    <string name="share"> AndroidDev</string>
+    <string name="gmail_address">goswamidevendra888@gmail.com</string>
+</resources>
